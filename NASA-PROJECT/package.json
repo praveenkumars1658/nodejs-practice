@@ -1,0 +1,22 @@
+{
+  "name": "nasa-project",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "install-sever":"npm i --prefix Server",
+    "install-client":"npm i --prefix Client",
+    "install":"npm run install-sever & npm run install-client",
+    "server":"npm run watch --prefix Server",
+    "client":"npm start --prefix Client",
+    "both":"npm run server & npm run client",  
+    "test": "npm  test --prefix Server && npm  test --prefix Client",
+    "deploy":"npm run build --prefix Client && npm start --prefix Server"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "description": ""
+}
+
+
